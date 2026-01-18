@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class> # Класс MainWindow — это главное окно программы. Он ссылается на класс в коде C++, который управляет этим интерфейсом.
+ <widget class="QMainWindow" name="MainWindow"> # элемент описывает основное окно программы, в котором будут находиться все элементы интерфейса.
+  <property name="geometry"> # Определяет размеры и позицию окна MainWindow
+   <rect> #Эти значения определяют размер и положение окна программы на экране.
+    <x>0</x> # координаты левого верхнего угла окна (0, 0).
+    <y>0</y>
+    <width>300</width> # ширина и высота окна (300 и 243).
+    <height>243</height>
+   </rect> 
+  </property>
+  <property name="minimumSize"> # минимальный размер окна — ширина 300 пикселей, высота — минимум 0 пикселей.
+   <size>
+    <width>300</width> # Пользователь не сможет уменьшить окно по ширине меньше 300 пикселей.
+    <height>0</height>
+   </size>
+  </property>
+  <property name="windowTitle"> # Устанавливает заголовок окна, который будет отображаться на панели заголовка.
+   <string>Brick_Game_v2.0</string>
+  </property>
+  <property name="styleSheet"> # Можно добавить стили, чтобы изменить внешний вид элементов интерфейса, например, изменить цвет кнопок.
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget"> # Создаёт центральный виджет окна QMainWindow, который будет содержать все остальные элементы интерфейса.
+   <widget class="QWidget" name="gridLayoutWidget"> # Создаёт виджет с сеточной компоновкой (QGridLayout) внутри центрального виджета. Он будет располагать элементы, такие как кнопки.
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>130</y>
+      <width>281</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <layout class="QGridLayout" name="gridLayout">
+     <item row="0" column="2">
+      <widget class="QPushButton" name="snakeButton"> # Создаёт кнопку с надписью "SNAKE".
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Minimum" vsizetype="Preferred">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <property name="text">
+        <string>SNAKE</string> # — текст, отображаемый на кнопке.
+       </property> # Когда пользователь нажмёт на кнопку, будет вызвана функция on_snakeButton_clicked().
+      </widget>
+     </item>
+     <item row="0" column="0">
+      <widget class="QPushButton" name="tetrisButton"> # Создаёт кнопку с надписью "TETRIS"
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Minimum" vsizetype="Preferred">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <property name="text">
+        <string>TETRIS</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <spacer name="horizontalSpacer"> # Создаёт горизонтальный разделитель между кнопками.
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeType">
+        <enum>QSizePolicy::Fixed</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>10</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QLabel" name="label"> # Создаёт метку (QLabel) с текстом "Brick_Game_v2.0". Метка отображается в верхней части окна.
+    <property name="geometry"> # — задаёт координаты и размер метки.
+     <rect>
+      <x>40</x>
+      <y>50</y>
+      <width>216</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font> # — шрифт метки: Noto Mono с размером 18 и жирным начертанием.
+      <family>Noto Mono</family>
+      <pointsize>18</pointsize>
+      <italic>false</italic>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="text">
+     <string>Brick_Game_v2.0</string>
+    </property>
+    <property name="textFormat">
+     <enum>Qt::PlainText</enum>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
